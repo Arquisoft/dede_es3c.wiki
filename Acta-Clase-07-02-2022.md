@@ -1,5 +1,5 @@
 # Reunión de equipo PL3-ES-03-C
-## 06-02-2022 : 17:45
+## 06-02-2022 : 10:20
 ### Asistentes:
 
 - [ ] Sergio Arroni Del Riego-UO276341
@@ -12,6 +12,7 @@
 Esta reunión tiene como propósito organizar la documentación en partes para que todos los miembros del grupo aporten a ella de forma 
 equitativa. 
 Se ha decidido repartir los 12 puntos de la plantilla Arc42 entre los 4 de forma que todos nosotros tengamos que implementarla con mas o menos el mismo número de diagramas a realizar por persona. El glosario (punto 12) se desarrollará según vayan apareciendo términos por lo que es un punto que se reparte entre todos para que cada uno añada los conceptos que cpnsidere importantes en relación a su parte de la documentación.
+La reunión ha finalizado a las 11:00
 
 ### Trabajo realizado por cada miembro del equipo desde la última reunión:
 Se han abierto issues de debate acerca de la persistencia y tareas a realizar, se ha creado el tablero del proyecto y se han hecho algunos puntos de la documentación a sucio.
