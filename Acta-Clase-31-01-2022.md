@@ -1,10 +1,10 @@
 ### Reunión de equipo PL3-ES-03-C
 ### 31-01-2022
 ### Asistentes:
-* Sergio Arroni Del Riego-UO276341
-* Alejandro Álvarez Solís-UO232627
-* Sonia Fernández Coto-UO276237
-* Nuria Inchaurrandieta Fernández-UO277418
+* [x] Sergio Arroni Del Riego-UO276341
+* [x] Alejandro Álvarez Solís-UO232627
+* [x] Sonia Fernández Coto-UO276237
+* [x] Nuria Inchaurrandieta Fernández-UO277418
 ### Propósito
 Esta reunión tiene como propósito establecer un plan de trabajo inicial y una organización previa al desarrollo de la aplicación DeDe. Para ello, se han tomado decisiones sobre las tecnologías a utilizar entre las que se incluyen: 
 -	Visual Studio o Visual Studio Code como IDE
