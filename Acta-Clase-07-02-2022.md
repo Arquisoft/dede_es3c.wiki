@@ -2,10 +2,10 @@
 ## 06-02-2022 : 10:20
 ### Asistentes:
 
-- [ ] Sergio Arroni Del Riego-UO276341
-- [ ] Alejandro Álvarez Solís-UO232627
-- [ ] Sonia Fernández Coto-UO276237
-- [ ] Nuria Inchaurrandieta Fernández-UO277418
+- [x] Sergio Arroni Del Riego-UO276341
+- [x] Alejandro Álvarez Solís-UO232627
+- [x] Sonia Fernández Coto-UO276237
+- [x] Nuria Inchaurrandieta Fernández-UO277418
 
 ### Propósito
 
