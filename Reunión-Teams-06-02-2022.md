@@ -1,10 +1,10 @@
 ### Reunión de equipo PL3-ES-03-C
 ### 06-02-2022 : 17:45
 ### Asistentes:
-* Sergio Arroni Del Riego-UO276341
-* Alejandro Álvarez Solís-UO232627
-* Sonia Fernández Coto-UO276237
-* Nuria Inchaurrandieta Fernández-UO277418
+* [x] Sergio Arroni Del Riego-UO276341
+* [x] Alejandro Álvarez Solís-UO232627
+* [x] Sonia Fernández Coto-UO276237
+* [x] Nuria Inchaurrandieta Fernández-UO277418
 ### Propósito
 Esta reunión tiene como propósito jutificar decisiones respecto al desarrollo y planificar la documentación. Las herramientas a utilizar para el 
 desarrollo de DeDe son:
