@@ -1,5 +1,5 @@
-### Reunión de equipo PL3-ES-03-C
-### 06-02-2022 : 17:45
+# Reunión de equipo PL3-ES-03-C
+## 06-02-2022 : 17:45
 ### Asistentes:
 * [x] Sergio Arroni Del Riego-UO276341
 * [x] Alejandro Álvarez Solís-UO232627
