@@ -18,7 +18,7 @@ Se han dividido y completado los puntos
 - Sergio Arroni Del Riego: 
 1. System Scope and context (3.1)
 2. Solution Strategy (4) 
-3.Concepts, Persistence (8.2)
+3. Concepts, Persistence (8.2)
 - Alejandro Álvarez Solís: 
 1. Architecture Constraints (2) 
 2. Building block view - Level 1 (5.1)
