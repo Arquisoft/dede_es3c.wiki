@@ -30,7 +30,7 @@ dado.
 - Nuria Inchaurrandieta Fernández:
 ### Tareas nuevas y asignación
 Todos: Seguir investigando sobre React y SOLID, para poder avanzar, decidir la base de datos a utilizar y comenzar a desarrollar la documentación
-- [Tutorial de creación de un eCommerce](https://www.youtube.com/watch?v=4w1UmgkPcUk&t=1s)
+- [Tutorial de creación de un eCommerce](https://www.youtube.com/watch?v=377AQ0y6LPA&t=631s)
 - [Repositorio ejemplo del frontend e-commerce](https://github.com/adrianhajdin/project_e_commerce)
 * Sergio Arroni Del Riego-UO276341
 * Alejandro Álvarez Solís-UO232627
