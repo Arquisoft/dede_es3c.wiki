@@ -20,6 +20,7 @@ Respecto al json de los productos se compondrá inicialmente de los siguientes c
 Respecto a la información que vamos a almacenar en los PODs de SOLID, se ha decidido almacenar momentáeamente y mientras no haya estándar:
 - Nombre y apellidos
 - Dirección
+
 Reunión finalizada a las: 21:00
 ### Trabajo realizado por cada miembro del equipo desde la última reunión:
 Se han dividido y completado todos los puntos de la documentación en su primera versión y se ha hecho merge a las ramas developer y master durante la reunión. Se ha intentado desplegar la documentación.
