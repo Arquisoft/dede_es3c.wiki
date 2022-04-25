@@ -19,4 +19,4 @@ Welcome to the dede_es3c wiki!
 - [11: Acta Clase 21 03 2022](https://github.com/Arquisoft/dede_es3c/wiki/11:-Acta-Clase-21-03-2022)
 - [12: Acta Clase 28 03 2022](https://github.com/Arquisoft/dede_es3c/wiki/12:-Acta-Clase-28-03-2022)
 - [13: Acta Clase 04 04 2022](https://github.com/Arquisoft/dede_es3c/wiki/13-Acta-Clase-04-04-2022)
-- [14: acta clase 18 04 2022](https://github.com/Arquisoft/dede_es3c/wiki/14-acta-clase-18-04-2022)
+- [14: Acta Clase 18 04 2022](https://github.com/Arquisoft/dede_es3c/wiki/14-acta-clase-18-04-2022)
