@@ -17,6 +17,7 @@
 - Se emplean microfrontends.
 - La aplicación está internacionalizada siguiendo una estructura de ficheros. 
 - El idioma y el contexto de usuario se definen mediante hooks de react "CreateContext" y "UseContext" de forma similar al patrón Redux
+- Se utiliza Cloudinary para guardar las imágenes ya que se reducen problemas de almacenamiento y se evitan problemas incompatibilidad
 - Se han utilizado dependencias externas para el diseño de la aplicación. Concretamente:
 1. MUI
 2. Bootstrap
